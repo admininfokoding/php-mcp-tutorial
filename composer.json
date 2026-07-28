@@ -1,0 +1,21 @@
+{
+    "name": "infokoding/php-mcp-tutorial",
+    "description": "Contoh Kode & Tutorial Implementasi Model Context Protocol (MCP) Client & Server di PHP 8.3",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Rusmawan Abdullah Sani",
+            "email": "rusmawan@infokoding.com",
+            "role": "DevOps Engineer & Author"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "InfoKoding\\Mcp\\": "src/"
+        }
+    }
+}
